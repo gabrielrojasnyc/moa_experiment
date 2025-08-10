@@ -1,5 +1,1 @@
-{"id":"M-01","bucket":"medium","task":"multi_constraint_writing","prompt":"Write a 3-sentence product description for a solar-powered phone charger. Must include its weight (200g) and battery capacity (10,000 mAh). End with 'FINAL:'."}
-{"id":"M-02","bucket":"medium","task":"coding","prompt":"Write a JavaScript function named 'isPrime' that returns true if a number is prime. End with 'FINAL:' followed by the code."}
-{"id":"M-03","bucket":"medium","task":"summarization","prompt":"Summarize the key plot points of the movie 'The Matrix' in under 100 words. End with 'FINAL:'."}
-{"id":"M-04","bucket":"medium","task":"math_reasoning","prompt":"A train travels 60 miles in 1.5 hours. Calculate its average speed in miles per hour. Show your work and end with 'FINAL:'."}
-{"id":"M-05","bucket":"medium","task":"comparison","prompt":"Compare the nutritional benefits of quinoa and white rice in bullet points. End with 'FINAL:'."}
+{"id":"medium_1","prompt":"Explain photosynthesis briefly."}

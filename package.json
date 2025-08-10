@@ -4,6 +4,9 @@
   "description": "Mixture-of-Agents experiment harness for evaluating model ensemble performance",
   "main": "dist/index.js",
   "type": "module",
+  "bin": {
+    "moa": "./src/cli.ts"
+  },
   "scripts": {
     "dev": "tsx src/index.ts",
     "build": "tsc",
@@ -11,7 +14,9 @@
     "test-connectivity": "tsx src/test-connectivity.ts",
     "test-propose": "tsx src/test-propose.ts",
     "test-aggregate": "tsx src/test-aggregate.ts",
-    "test-aggregate-comprehensive": "tsx src/test-aggregate-comprehensive.ts"
+    "test-aggregate-comprehensive": "tsx src/test-aggregate-comprehensive.ts",
+    "test-runner": "tsx src/test-runner.ts",
+    "moa": "tsx src/cli.ts"
   },
   "dependencies": {
     "dotenv": "^17.2.1",

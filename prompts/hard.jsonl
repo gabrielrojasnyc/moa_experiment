@@ -1,5 +1,1 @@
-{"id":"H-01","bucket":"hard","task":"multi_hop_reasoning","prompt":"If Alice is older than Bob, and Bob is older than Carol, who is the oldest among the three? Explain reasoning and end with 'FINAL:'."}
-{"id":"H-02","bucket":"hard","task":"code_generation","prompt":"Write a Python script to read a CSV file of sales data, group it by product category, and output total sales per category as JSON. End with 'FINAL:'."}
-{"id":"H-03","bucket":"hard","task":"long_form_synthesis","prompt":"Discuss the economic and environmental impacts of transitioning a country's power grid to 100% renewable energy. Include both short-term and long-term perspectives. End with 'FINAL:'."}
-{"id":"H-04","bucket":"hard","task":"chain_of_thought_math","prompt":"A store sells apples at $2 each and oranges at $3 each. If I buy 4 apples and 3 oranges, how much do I spend? Show each step and end with 'FINAL:'."}
-{"id":"H-05","bucket":"hard","task":"cross_domain_analysis","prompt":"Explain how blockchain technology could be applied to supply chain management. Include potential benefits and challenges. End with 'FINAL:'."}
+{"id":"hard_1","prompt":"Analyze the economic implications of quantum computing."}
