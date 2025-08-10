@@ -247,6 +247,37 @@ program
     }
   });
 
+// Dashboard command - start web dashboard
+program
+  .command('dashboard')
+  .description('🖥️ Start the web dashboard for monitoring experiments')
+  .option('-p, --port <port>', 'Port for dashboard server', '3000')
+  .action(async (options) => {
+    console.log('🖥️ Starting MoA Dashboard...\n');
+    
+    try {
+      const { DashboardServer } = await import('./dashboard-server.js');
+      const server = new DashboardServer(parseInt(options.port));
+      
+      await server.start();
+      
+      console.log(`\n🌐 Dashboard available at: http://localhost:${options.port}`);
+      console.log('📊 Real-time experiment monitoring active');
+      console.log('⏹️  Press Ctrl+C to stop');
+      
+      // Graceful shutdown
+      process.on('SIGINT', async () => {
+        console.log('\n🛑 Shutting down dashboard server...');
+        await server.stop();
+        process.exit(0);
+      });
+      
+    } catch (error) {
+      console.error('❌ Failed to start dashboard:', error);
+      process.exit(1);
+    }
+  });
+
 // Examples command - show usage examples
 program
   .command('examples')
@@ -274,6 +305,10 @@ program
     
     console.log('\n6️⃣ Validate system:');
     console.log('   moa test');
+    
+    console.log('\n7️⃣ Start web dashboard:');
+    console.log('   moa dashboard');
+    console.log('   moa dashboard --port 8080');
     
     console.log('\n🔧 Configuration:');
     console.log('   export OPENROUTER_API_KEY="your-key-here"');

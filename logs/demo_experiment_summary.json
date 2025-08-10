@@ -1,0 +1,113 @@
+{
+  "experimentId": "demo_experiment",
+  "startTime": "2025-08-10T20:40:54.929Z",
+  "endTime": "2025-08-10T20:40:59.956Z",
+  "totalPrompts": 10,
+  "completedPrompts": 7,
+  "successRate": 0.7,
+  "totalDurationMs": 40312.15100454987,
+  "totalTokens": 16495,
+  "totalCostUSD": 0.15286900783903135,
+  "budgetLimitUSD": 50,
+  "conditionStats": {
+    "baseline_single": {
+      "completed": 1,
+      "successRate": 0.5,
+      "avgDurationMs": 2203.983022547941,
+      "avgTokens": 1061,
+      "avgCostUSD": 0.008722790445693598
+    },
+    "moa_1l_vote": {
+      "completed": 1,
+      "successRate": 0.5,
+      "avgDurationMs": 4173.212536452349,
+      "avgTokens": 1918,
+      "avgCostUSD": 0.015595726173125178
+    },
+    "moa_1l_synth": {
+      "completed": 2,
+      "successRate": 1,
+      "avgDurationMs": 4376.625231082677,
+      "avgTokens": 1609.5,
+      "avgCostUSD": 0.013149905019232053
+    },
+    "moa_2l_vote_synth": {
+      "completed": 1,
+      "successRate": 0.5,
+      "avgDurationMs": 4692.1706960415395,
+      "avgTokens": 1649,
+      "avgCostUSD": 0.0158127103434837
+    },
+    "moa_2l_synth_synth": {
+      "completed": 2,
+      "successRate": 1,
+      "avgDurationMs": 4607.101885349356,
+      "avgTokens": 1910.5,
+      "avgCostUSD": 0.019558134466549578
+    }
+  },
+  "difficultyStats": {
+    "simple": {
+      "completed": 3,
+      "successRate": 0.75,
+      "avgDurationMs": 4454.583698494573,
+      "avgTokens": 1834.6666666666667
+    },
+    "medium": {
+      "completed": 2,
+      "successRate": 0.6666666666666666,
+      "avgDurationMs": 4620.884580348166,
+      "avgTokens": 1764
+    },
+    "hard": {
+      "completed": 2,
+      "successRate": 0.6666666666666666,
+      "avgDurationMs": 3215.6501158629226,
+      "avgTokens": 1318
+    }
+  },
+  "fastestConditions": [
+    {
+      "condition": "baseline_single",
+      "avgDurationMs": 2203.983022547941
+    },
+    {
+      "condition": "moa_1l_vote",
+      "avgDurationMs": 4173.212536452349
+    },
+    {
+      "condition": "moa_1l_synth",
+      "avgDurationMs": 4376.625231082677
+    },
+    {
+      "condition": "moa_2l_synth_synth",
+      "avgDurationMs": 4607.101885349356
+    },
+    {
+      "condition": "moa_2l_vote_synth",
+      "avgDurationMs": 4692.1706960415395
+    }
+  ],
+  "mostEfficientConditions": [
+    {
+      "condition": "baseline_single",
+      "costPerPrompt": 0.008722790445693598
+    },
+    {
+      "condition": "moa_1l_synth",
+      "costPerPrompt": 0.013149905019232053
+    },
+    {
+      "condition": "moa_1l_vote",
+      "costPerPrompt": 0.015595726173125178
+    },
+    {
+      "condition": "moa_2l_vote_synth",
+      "costPerPrompt": 0.0158127103434837
+    },
+    {
+      "condition": "moa_2l_synth_synth",
+      "costPerPrompt": 0.019558134466549578
+    }
+  ]
+}

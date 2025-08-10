@@ -16,20 +16,26 @@
     "test-aggregate": "tsx src/test-aggregate.ts",
     "test-aggregate-comprehensive": "tsx src/test-aggregate-comprehensive.ts",
     "test-runner": "tsx src/test-runner.ts",
-    "moa": "tsx src/cli.ts"
+    "moa": "tsx src/cli.ts",
+    "dashboard": "tsx src/dashboard-server.ts",
+    "demo-dashboard": "tsx src/demo-dashboard.ts"
   },
   "dependencies": {
+    "@types/express": "^5.0.3",
+    "@types/ws": "^8.18.1",
+    "commander": "^14.0.0",
     "dotenv": "^17.2.1",
-    "yaml": "^2.8.1",
-    "zod": "^4.0.17",
+    "express": "^5.1.0",
     "p-limit": "^6.2.0",
     "p-retry": "^6.2.1",
-    "commander": "^14.0.0"
+    "ws": "^8.18.3",
+    "yaml": "^2.8.1",
+    "zod": "^4.0.17"
   },
   "devDependencies": {
+    "@types/node": "^24.2.1",
     "tsx": "^4.20.3",
-    "typescript": "^5.9.2",
-    "@types/node": "^24.2.1"
+    "typescript": "^5.9.2"
   },
   "keywords": [
     "mixture-of-agents",
