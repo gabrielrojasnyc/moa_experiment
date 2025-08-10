@@ -1,0 +1,5 @@
+{"id":"S-01","bucket":"simple","task":"factual_qa","prompt":"What is the capital city of Japan? Provide the answer after 'FINAL:'."}
+{"id":"S-02","bucket":"simple","task":"summarization","prompt":"Summarize the following sentence in 10 words or fewer: 'The Eiffel Tower is a wrought-iron lattice tower located in Paris, France, built in 1889.' End your summary with 'FINAL:'."}
+{"id":"S-03","bucket":"simple","task":"definition","prompt":"Define 'machine learning' in one concise sentence. End with 'FINAL:'."}
+{"id":"S-04","bucket":"simple","task":"unit_conversion","prompt":"Convert 5 kilometers to miles. Show calculation and end with 'FINAL:'."}
+{"id":"S-05","bucket":"simple","task":"fact_check","prompt":"Is Mount Everest taller than Mount Kilimanjaro? Answer with 'Yes' or 'No' and end with 'FINAL:'."}

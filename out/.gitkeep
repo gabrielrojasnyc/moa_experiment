@@ -1,0 +1,2 @@
+# This file ensures the out/ directory is tracked in git
+# Actual output files will be gitignored but this directory structure is preserved

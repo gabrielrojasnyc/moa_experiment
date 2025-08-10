@@ -1,0 +1,7 @@
+conditions:
+  - baseline_single
+  - moa_1l_vote
+  - moa_1l_synth
+  - moa_2l_vote_synth
+  - moa_2l_synth_synth
+combos: [open_source, closed_latest, non_american, american]
