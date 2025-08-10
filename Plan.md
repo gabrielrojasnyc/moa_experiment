@@ -36,7 +36,6 @@ This plan defines the step-by-step process to **design, build, and run** the MoA
 
 4. **Config Files**
    - `configs/models.yml` – Lists proposers & aggregators for each combo.
-   - `configs/prices.yml` – $/M tokens (input & output) for each model.
    - `configs/run-matrix.yml` – All combos × conditions to run.
 
 ---

@@ -1,2 +1,15 @@
-{"id":"simple_1","prompt":"What is 2 + 2?"}
-{"id":"simple_2","prompt":"Name a color."}
+{"id":"S-01","bucket":"simple","task":"factual_qa","prompt":"What is the capital city of Japan? Provide the answer after 'FINAL:'."}
+{"id":"S-02","bucket":"simple","task":"summarization","prompt":"Summarize the following sentence in 10 words or fewer: 'The Eiffel Tower is a wrought-iron lattice tower located in Paris, France, built in 1889.' End your summary with 'FINAL:'."}
+{"id":"S-03","bucket":"simple","task":"definition","prompt":"Define 'machine learning' in one concise sentence. End with 'FINAL:'."}
+{"id":"S-04","bucket":"simple","task":"unit_conversion","prompt":"Convert 5 kilometers to miles. Show calculation and end with 'FINAL:'."}
+{"id":"S-05","bucket":"simple","task":"fact_check","prompt":"Is Mount Everest taller than Mount Kilimanjaro? Answer with 'Yes' or 'No' and end with 'FINAL:'."}
+{"id":"S-06","bucket":"simple","task":"factual_qa","prompt":"Who wrote the novel '1984'? Provide the answer after 'FINAL:'."}
+{"id":"S-07","bucket":"simple","task":"summarization","prompt":"Summarize in one sentence: 'Water freezes at 0 degrees Celsius and boils at 100 degrees Celsius at sea level.' End with 'FINAL:'."}
+{"id":"S-08","bucket":"simple","task":"definition","prompt":"Define the term 'API' in one concise sentence. End with 'FINAL:'."}
+{"id":"S-09","bucket":"simple","task":"unit_conversion","prompt":"Convert 3 liters to milliliters. Show the result and end with 'FINAL:'."}
+{"id":"S-10","bucket":"simple","task":"fact_check","prompt":"Is the Pacific Ocean larger than the Atlantic Ocean? Answer with 'Yes' or 'No' and end with 'FINAL:'."}
+{"id":"S-11","bucket":"simple","task":"list_creation","prompt":"List three primary colors. End with 'FINAL:'."}
+{"id":"S-12","bucket":"simple","task":"arithmetic","prompt":"What is 45 multiplied by 6? Show the result and end with 'FINAL:'."}
+{"id":"S-13","bucket":"simple","task":"date_fact","prompt":"What day of the week was January 1, 2000? End with 'FINAL:'."}
+{"id":"S-14","bucket":"simple","task":"translation","prompt":"Translate the English word 'apple' into Spanish. End with 'FINAL:'."}
+{"id":"S-15","bucket":"simple","task":"true_false","prompt":"True or False: The human body has four lungs. End with 'FINAL:'."}
